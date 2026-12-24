@@ -44,7 +44,7 @@ author:
 - given: Mario
   family: Lezcano-Casado
 - given: David
-  family: Martı́nez-Rubio
+  family: Martínez-Rubio
 date: 2019-05-24
 container-title: Proceedings of the 36th International Conference on Machine Learning
 genre: inproceedings
