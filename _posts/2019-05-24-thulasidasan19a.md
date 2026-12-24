@@ -24,7 +24,7 @@ abstract: We introduce a novel method to combat label noise when training deep n
   behavior that enable dynamic adaption of abstention rates based on learning progress
   during training. We demonstrate the utility of the deep abstaining classifier for
   various image classification tasks under different types of label noise; in the
-  case of arbitrary label noise, we show significant im- provements over previously
+  case of arbitrary label noise, we show significant improvements over previously
   published results on multiple image benchmarks.
 layout: inproceedings
 id: thulasidasan19a
