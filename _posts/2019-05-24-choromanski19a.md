@@ -14,7 +14,7 @@ abstract: Many machine learning methods making use of Monte Carlo sampling in ve
   Exact orthogonal coupling of samples is computationally intensive, hence approximate
   methods have been of great interest. In this paper, we present a unifying perspective
   of many approximate methods by considering Givens transformations, propose new approximate
-  methods based on this framework, and demonstrate the ﬁrst statistical guarantees
+  methods based on this framework, and demonstrate the first statistical guarantees
   for families of approximate methods in kernel approximation. We provide extensive
   empirical evaluations with guidance for practitioners.
 layout: inproceedings
